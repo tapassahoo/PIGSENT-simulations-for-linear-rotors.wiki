@@ -42,3 +42,32 @@ Analysis incomplete: Skipped data from the beginning - 0. Final results are show
 
 ***
 
+## 2. List of simulations for 8-HF
+
+### 2. 1. Energy vs tau at fixed beta = 0.2 K-1
+
+**A set of nearest neighbouring distances -**
+
+* `r = [0.5 - 2.0 in increment 0.5] Angstrom `
+ 
+`P = [10, 20, 30, 40, 50, 60] `
+
+`MC Blocks=80,000`
+
+`MC Pass=100`
+
+Current status: Submitted in **graham.computecanada.ca**
+
+***
+
+`/scratch/tapas/linear-rotors/ENT-RotDOFs-Rpt*Angstrom-beta0.2Kinv-Blocks80000-Passes100-System8HF-ParticleA1-e0vsbeads-EXTENDED_ENSMBL* `
+
+**self.step in inputFile.py is a list of MC step size for angular DOFs.**
+
+* self.step=[2.0, 2.0, 2.0, 2.0, 1.5, 1.5, 1.5, 1.2, 1.1, 1.1] **r = [0.5-2.0] Angstrom**
+
+Analysis incomplete: Skipped data from the beginning - 0. Final results are shown for preskip 0.
+
+***
+
+
