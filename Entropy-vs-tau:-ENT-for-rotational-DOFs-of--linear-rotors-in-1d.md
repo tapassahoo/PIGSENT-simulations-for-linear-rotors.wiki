@@ -36,6 +36,8 @@ Current status: Submitted in **graham.computecanada.ca**
 
 * self.step=[2.0, 2.0, 2.0, 2.0, 1.5, 1.5, 1.5, 1.2, 1.1, 1.1] **r = [0.5-8.0] Angstrom**
 
+* self.step=[1.0, 1.5, 1.4, 1.3, 1.2, 1.1, 1.0, 1.0, 1.0, 1.0] **r = [9.0-20.0] Angstrom**
+
 Analysis incomplete: Skipped data from the beginning - 0. Final results are shown for preskip 0.
 
 ***
