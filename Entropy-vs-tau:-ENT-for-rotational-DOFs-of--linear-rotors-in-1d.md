@@ -60,7 +60,7 @@ Current status: Submitted in **graham.computecanada.ca**
 
 ***
 
-`/scratch/tapas/linear-rotors/ENT-RotDOFs-Rpt*Angstrom-beta0.2Kinv-Blocks80000-Passes100-System8HF-ParticleA1-e0vsbeads-EXTENDED_ENSMBL-WOR-PIMC* `
+`/scratch/tapas/linear-rotors/ENT-RotDOFs-Rpt*Angstrom-beta0.2Kinv-Blocks80000-Passes100-System8HF-ParticleA1-e0vsbeads-EXTENDED_ENSMBL-WOR-* `
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
