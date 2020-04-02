@@ -70,13 +70,13 @@ Analysis incomplete: Skipped data from the beginning - 0. Final results are show
 
 ***
 
-## 3. List of simulations for 8-HF
+## 3. List of simulations for 16-HF
 
 ### 3. 1. Energy vs tau at fixed beta = 0.2 K-1
 
 **A set of nearest neighbouring distances -**
 
-* `r = [0.8 - 1.4 in increment 0.2] Angstrom `
+* `r = [0.8 - 1.6 in increment 0.2] Angstrom `
  
 `P = [10, 20, 30, 40] `
 
