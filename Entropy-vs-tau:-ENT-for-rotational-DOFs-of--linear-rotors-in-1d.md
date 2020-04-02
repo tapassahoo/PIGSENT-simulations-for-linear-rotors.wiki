@@ -64,7 +64,7 @@ Current status: Submitted in **graham.computecanada.ca**
 
 **self.step in inputFile.py is a list of MC step size for angular DOFs.**
 
-* self.step=[2.0, 2.0, 2.0, 2.0, 1.5, 1.5, 1.5, 1.2, 1.1, 1.1] **r = [0.5-2.0] Angstrom**
+* self.step=[2.0, 2.0, 2.0, 2.0, 1.5, 1.5, 1.5, 1.2, 1.1, 1.1] **r = [0.5-4.0] Angstrom**
 
 Analysis incomplete: Skipped data from the beginning - 0. Final results are shown for preskip 0.
 
