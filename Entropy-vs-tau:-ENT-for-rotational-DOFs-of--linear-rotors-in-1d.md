@@ -68,7 +68,9 @@ Current status: Submitted in **graham.computecanada.ca**
 
 * self.step=[2.0, 2.0, 2.0, 2.0, 1.5, 1.5, 1.5, 1.2, 1.1, 1.1] **r = [0.5-4.0] Angstrom**
 
-Analysis incomplete: Skipped data from the beginning - 0. Final results are shown for preskip 0.
+Analysis incomplete: Skipped data from the beginning - 0, 40000, 60000, 70000. Final results are shown for preskip 0.
+
+**output** `/home/tapas/ResultsOfENT/ENT-RotDOFs-Rpt10.05Angstrom-gFactor*-Entropy-vs-tau-fixed-beta0.2Kinv-Blocks80000-Passes100-System8HF-ParticleA4-EXTENDED_ENSMBL-WOR-preskip*-postskip0.txt`
 
 ***
 
