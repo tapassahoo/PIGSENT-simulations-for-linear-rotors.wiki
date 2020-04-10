@@ -102,6 +102,8 @@ Current status: Submitted in **graham.computecanada.ca**
 
 Analysis incomplete: Skipped data from the beginning - 0. Final results are shown for preskip 0.
 
+**output** `/home/tapas/ResultsOfENT/ENT-RotDOFs-Rpt10.05Angstrom-gFactor*-Entropy-vs-tau-fixed-beta0.2Kinv-Blocks80000-Passes100-System16HF-ParticleA8-EXTENDED_ENSMBL-WOR-preskip*-postskip0.txt`
+
 ***
 
 
