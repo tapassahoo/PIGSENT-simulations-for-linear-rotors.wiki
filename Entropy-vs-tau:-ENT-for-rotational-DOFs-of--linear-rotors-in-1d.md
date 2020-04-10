@@ -8,7 +8,7 @@ We have performed the simulations on **dipole-dipole interaction potential**. In
 
 Data stored in **graham.computecanada.ca**
 
-Current status: **Running**
+Current status: **Completed**
 
 ***
 
