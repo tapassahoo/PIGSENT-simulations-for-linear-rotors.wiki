@@ -52,7 +52,7 @@ Analysis incomplete: Skipped data from the beginning - 0, 40000, 60000, 70000. F
 
 **A set of nearest neighbouring distances -**
 
-* `r = [0.5 - 2.0 in increment 0.5] Angstrom `
+* `r = [0.5 - 4.0 in increment 0.5] Angstrom `
  
 `P = [10, 20, 30, 40, 50, 60] `
 
