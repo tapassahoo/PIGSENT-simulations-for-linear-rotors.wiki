@@ -10,6 +10,8 @@ Data stored in **graham.computecanada.ca**
 
 Current status: **Completed**
 
+**Note: For N=16, jobs are cancelled due to "DUE TO TIME LIMIT"**
+
 ***
 
 ## 1. List of simulations for 2-HF
